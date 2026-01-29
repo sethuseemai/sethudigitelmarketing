@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Structure — APEX Intelligence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #0a0a0a;
+            color: #e0e0e0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            border-bottom: 1px solid #1a1a1a;
+            padding-bottom: 40px;
+            margin-bottom: 60px;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff 0%, #00ff88 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 16px;
+            letter-spacing: -2px;
+        }
+        
+        .tagline {
+            color: #666;
+            font-size: 1.1rem;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        
+        .page-section {
+            background: #111111;
+            border: 1px solid #1f1f1f;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .page-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #00ff88, #00ccff);
+        }
+        
+        .page-number {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 4rem;
+            font-weight: 900;
+            color: #1a1a1a;
+            line-height: 1;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .page-type {
+            display: inline-block;
+            background: #00ff8820;
+            color: #00ff88;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+        }
+        
+        h3 {
+            color: #00ccff;
+            font-size: 1.2rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .copy-block {
+            background: #0a0a0a;
+            border-left: 2px solid #00ff88;
+            padding: 20px;
+            margin: 16px 0;
+            font-style: italic;
+            color: #999;
+        }
+        
+        .hook {
+            font-size: 1.4rem;
+            color: #ffffff;
+            font-weight: 600;
+            font-style: normal;
+            margin-bottom: 8px;
+        }
+        
+        ul {
+            margin-left: 24px;
+            margin-top: 12px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #b0b0b0;
+        }
+        
+        strong {
+            color: #ffffff;
+        }
+        
+        .cta-example {
+            background: linear-gradient(135deg, #00ff88, #00ccff);
+            color: #000;
+            padding: 16px 32px;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: 700;
+            margin-top: 16px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+        
+        .nav-structure {
+            background: #0d0d0d;
+            border: 1px solid #252525;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 50px;
+        }
+        
+        .nav-structure h3 {
+            margin-top: 0;
+        }
+        
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        
+        .nav-item {
+            background: #111;
+            padding: 16px;
+            border-radius: 6px;
+            border: 1px solid #1f1f1f;
+            font-size: 0.9rem;
+        }
+        
+        .accent {
+            color: #00ff88;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>APEX Intelligence</h1>
+            <p class="tagline">Site Architecture — The Future Doesn't Wait</p>
+        </header>
+        
+        <div class="nav-structure">
+            <h3>Navigation Structure</h3>
+            <div class="nav-grid">
+                <div class="nav-item"><strong>Home</strong></div>
+                <div class="nav-item"><strong>Services</strong></div>
+                <div class="nav-item"><strong>Case Studies</strong></div>
+                <div class="nav-item"><strong>Insights</strong></div>
+                <div class="nav-item"><strong>Contact</strong></div>
+            </div>
+        </div>
+
+        <!-- HOME PAGE -->
+        <div class="page-section">
+            <span class="page-number">01</span>
+            <h2>Home / Landing</h2>
+            <span class="page-type">Hero Page</span>
+            
+            <h3>Hero Section</h3>
+            <div class="copy-block">
+                <div class="hook">You're not behind. You're extinct.</div>
+                Most companies talk about AI. We build it into your DNA. The question isn't if you'll adapt — it's if you'll survive the transition.
+            </div>
+            
+            <p><strong>Visuals:</strong> Dark background, neural network animations, glitch effects, neon green accents</p>
+            <p><strong>CTA:</strong></p>
+            <span class="cta-example">Enter the System</span>
+            
+            <h3>Authority Block</h3>
+            <ul>
+                <li><strong>Headline:</strong> "Built for the 1%"</li>
+                <li>No case studies. No portfolios. Just results that rewrite industries.</li>
+                <li>Partner logos (Fortune 500, encrypted/redacted for mystery)</li>
+            </ul>
+            
+            <h3>Services Teaser</h3>
+            <div class="copy-block">
+                <div class="hook">Three pillars. Zero compromise.</div>
+                AI Strategy — Automation Infrastructure — Predictive Intelligence
+            </div>
+            
+            <h3>Social Proof (Dark Testimonial Style)</h3>
+            <p>Single rotating quote, white text on black, minimal attribution:</p>
+            <div class="copy-block">
+                "They don't consult. They reconstruct." — Chief Innovation Officer, Undisclosed
+            </div>
+        </div>
+
+        <!-- SERVICES PAGE -->
+        <div class="page-section">
+            <span class="page-number">02</span>
+            <h2>Services</h2>
+            <span class="page-type">Offer Breakdown</span>
+            
+            <h3>Page Hook</h3>
+            <div class="copy-block">
+                <div class="hook">We don't fix problems. We eliminate vulnerabilities.</div>
+                Your competitors are still hiring. You'll be deploying.
+            </div>
+            
+            <h3>Service 1: AI Strategy & Architecture</h3>
+            <ul>
+                <li><strong>Hook:</strong> "Stop asking what AI can do. Ask what you can't afford NOT to automate."</li>
+                <li>Custom AI roadmaps built for scale, not trends</li>
+                <li>Proprietary frameworks, zero cookie-cutter solutions</li>
+                <li><strong>Outcome:</strong> Clarity. Speed. Dominance.</li>
+            </ul>
+            
+            <h3>Service 2: Autonomous Systems</h3>
+            <ul>
+                <li><strong>Hook:</strong> "While others optimize, we obsolete."</li>
+                <li>End-to-end automation — from workflow to decision-making</li>
+                <li>Built on neural architecture, not band-aids</li>
+                <li><strong>Outcome:</strong> Your company runs while you sleep.</li>
+            </ul>
+            
+            <h3>Service 3: Predictive Intelligence</h3>
+            <ul>
+                <li><strong>Hook:</strong> "See the market before it moves."</li>
+                <li>Real-time forecasting, behavioral modeling, demand synthesis</li>
+                <li>Data isn't insights. Prediction is power.</li>
+                <li><strong>Outcome:</strong> You don't react. You dictate.</li>
+            </ul>
+            
+            <p><strong>CTA at bottom:</strong></p>
+            <span class="cta-example">Request Access</span>
+        </div>
+
+        <!-- CASE STUDIES -->
+        <div class="page-section">
+            <span class="page-number">03</span>
+            <h2>Case Studies</h2>
+            <span class="page-type">Proof Engine</span>
+            
+            <h3>Page Hook</h3>
+            <div class="copy-block">
+                <div class="hook">We don't publish everything. Just the ones that changed everything.</div>
+            </div>
+            
+            <h3>Case Study Format (Each Entry)</h3>
+            <ul>
+                <li><strong>Industry:</strong> [Redacted] / Fortune 100</li>
+                <li><strong>Challenge:</strong> Legacy infrastructure bleeding $40M annually</li>
+                <li><strong>Solution:</strong> Full AI overhaul — 6-month deployment</li>
+                <li><strong>Result:</strong> 78% cost reduction. 3x output. Zero headcount increase.</li>
+            </ul>
+            
+            <p><strong>Visual Style:</strong> Black cards, encrypted project names, neon data visualizations, before/after metrics in bold contrast</p>
+            
+            <h3>Gated Content</h3>
+            <p>"The Full Reports Are Classified" — Email gate for detailed breakdowns</p>
+        </div>
+
+        <!-- INSIGHTS / BLOG -->
+        <div class="page-section">
+            <span class="page-number">04</span>
+            <h2>Insights</h2>
+            <span class="page-type">Thought Leadership</span>
+            
+            <h3>Page Hook</h3>
+            <div class="copy-block">
+                <div class="hook">The future isn't written in whitepapers. It's coded in silence.</div>
+            </div>
+            
+            <h3>Content Themes</h3>
+            <ul>
+                <li><strong>"Why Your AI Strategy Is Already Obsolete"</strong> — provocative industry takedowns</li>
+                <li><strong>"The Automation Lie"</strong> — myth-busting around AI adoption</li>
+                <li><strong>"Neural Economics"</strong> — deep dives on AI-driven market shifts</li>
+            </ul>
+            
+            <p><strong>Tone:</strong> Sharp. Contrarian. No fluff. Every article challenges the status quo.</p>
+            <p><strong>CTA:</strong> "Join the Blacklist" (exclusive newsletter for industry disruptors)</p>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="page-section">
+            <span class="page-number">05</span>
+            <h2>Contact</h2>
+            <span class="page-type">Qualification Gate</span>
+            
+            <h3>Page Hook</h3>
+            <div class="copy-block">
+                <div class="hook">We don't take meetings. We take missions.</div>
+                If you're ready to rebuild, not patch — you're in the right place.
+            </div>
+            
+            <h3>Form Structure (Minimal, High-Friction)</h3>
+            <ul>
+                <li>Company Name</li>
+                <li>Annual Revenue (dropdown: <$10M / $10M-$100M / $100M+ / Prefer not to say)</li>
+                <li>What are you trying to kill? (open text — forces specificity)</li>
+                <li>Timeline (dropdown: Urgent / This Quarter / Exploratory)</li>
+            </ul>
+            
+            <p><strong>Submit Button:</strong></p>
+            <span class="cta-example">Initiate Contact</span>
+            
+            <h3>Post-Submit</h3>
+            <div class="copy-block">
+                "Request received. We'll reach out if it's a fit."
+            </div>
+            <p>No "thanks for reaching out" — just cold confidence.</p>
+        </div>
+
+        <!-- BONUS: FOOTER STRATEGY -->
+        <div class="page-section">
+            <span class="page-number">—</span>
+            <h2>Footer</h2>
+            <span class="page-type">Final Impression</span>
+            
+            <h3>Design Notes</h3>
+            <ul>
+                <li>Minimal links (Home, Services, Legal, Contact)</li>
+                <li>No social icons unless they're <span class="accent">locked/members-only communities</span></li>
+                <li>Tagline: <em>"Intelligence isn't artificial when it's engineered."</em></li>
+                <li>Copyright year + coded message: <span class="accent">© 2026 APEX — v4.1.9</span> (suggests version control, tech-forward)</li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+</html>
